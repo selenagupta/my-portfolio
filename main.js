@@ -57,6 +57,9 @@ function highlightActiveSection() {
 }
 
 // ── Intersection Observer — fade-in ───────────────────────────
+// Skipped for visitors who ask for reduced motion.
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 const observer = new IntersectionObserver(
   entries => {
     entries.forEach(entry => {
@@ -70,49 +73,9 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll(
-  '.about-grid, .skill-category, .project-card, .timeline-item, .contact-form, .contact-links'
+  '.about-grid, .project, .skill-category, .timeline-item, .education, .contact-links'
 ).forEach(el => {
+  if (reduceMotion) return;
   el.classList.add('fade-in');
   observer.observe(el);
 });
-
-// ── Contact form ───────────────────────────────────────────────
-const form   = document.getElementById('contact-form');
-const status = document.getElementById('form-status');
-
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-
-  const data = Object.fromEntries(new FormData(form));
-
-  // Basic client-side validation
-  if (!data.name.trim() || !data.email.trim() || !data.message.trim()) {
-    showStatus('Please fill in all fields.', 'error');
-    return;
-  }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
-    showStatus('Please enter a valid email address.', 'error');
-    return;
-  }
-
-  // Simulate sending (replace with real endpoint / EmailJS / Formspree, etc.)
-  const btn = form.querySelector('button[type="submit"]');
-  btn.disabled = true;
-  btn.textContent = 'Sending…';
-
-  await new Promise(r => setTimeout(r, 1200));
-
-  form.reset();
-  btn.disabled = false;
-  btn.textContent = 'Send Message';
-  showStatus('Message sent! I\'ll get back to you soon. 🎉', 'success');
-});
-
-function showStatus(msg, type) {
-  status.textContent = msg;
-  status.className   = `form-status ${type}`;
-  setTimeout(() => {
-    status.textContent = '';
-    status.className   = 'form-status';
-  }, 5000);
-}
