@@ -4,10 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Selena Gupta — Portfolio</title>
+  <meta name="description" content="Selena Gupta: computer vision and data science. Open-source pipelines for 3D cell segmentation, cell tracking and 3D shape description." />
+  <meta name="theme-color" content="#F9EFE3" />
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
 </head>
 <body>
 
@@ -17,12 +19,12 @@
       <a href="#hero" class="nav-logo">SG</a>
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </nav>
@@ -35,19 +37,16 @@
       <div class="container hero-inner">
         <p class="hero-greeting">Hi, I'm</p>
         <h1 class="hero-name">Selena Gupta</h1>
-        <h2 class="hero-title"> CV/ML Researcher | Data Scientist | Image Analysis · Predictive Modeling · Physics-Informed AI </h2>
+        <h2 class="hero-title">CV/ML Researcher | Data Scientist | Image Analysis · Predictive Modeling · Physics-Informed AI</h2>
         <p class="hero-desc">
-          I build computer vision pipelines and physics-informed predictive models to extract structured insight from complex 
-          visual data — trained in biophysics, 
-          fluent in Python and modern AI tooling, 
+          I build computer vision pipelines and physics-informed predictive models to extract structured insight from complex
+          visual data — trained in biophysics,
+          fluent in Python and modern AI tooling,
           experienced taking problems from raw imaging data to validated results.
         </p>
         <div class="hero-cta">
           <a href="#projects" class="btn btn-primary">View My Work</a>
           <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        </div>
-        <div class="hero-scroll-hint">
-          <span></span>
         </div>
       </div>
     </section>
@@ -63,62 +62,26 @@
         <div class="about-text">
           <h2 class="section-title">About Me</h2>
           <p>
-           I'm a Queens, NY native where I was first exposed to scientific and critical thinking at the Bronx High School of Science. 
-            That curiosity eventually led me through a PhD in Biology at NYU, where I developed computer vision pipelines and 
-            physics-informed models 
-            to study how cells navigate complex biological environments. I bring the same first-principles thinking I learned 
-            at the bench to every data problem — 
-            and I build faster than ever with modern AI tools like Claude and GitHub Copilot
+            I'm a Queens, NY native, and I was first exposed to scientific and critical thinking at the Bronx High School of Science.
+            That curiosity led me to a PhD in Biology at NYU, with a focus in mathematical biology, where I developed computer vision
+            pipelines and physics-informed models to study how cells navigate complex biological environments: 3D segmentation,
+            multi-object tracking and 3D shape analysis of hours-long 4D microscopy, and force-balance models that read surface
+            tension and pressure from cell shapes.
+          </p>
+          <p>
+            Most recently, as a Senior Data Scientist at L'Oréal's Research &amp; Innovation Center, I built machine-learning models
+            that relate a product's measured rheology to how its texture is perceived, and shipped them in an app that formulation
+            chemists run themselves. I bring the same first-principles thinking I learned at the bench to every data problem —
+            and I build faster than ever with modern AI tools like Claude and GitHub Copilot.
+          </p>
+          <p>
+            The projects below are open-source pipelines based on my PhD work: they segment cells in 3D, track them through time,
+            and describe their shapes.
           </p>
           <p>
             When I'm not coding, you'll find me spending time with my friends and family, biking,
             doodling for my Etsy shop, or exploring the latest open-source projects.
           </p>
-          <a href="#" class="btn btn-primary" download>Download Résumé</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── SKILLS ────────────────────────────────────────────── -->
-    <section class="section skills" id="skills">
-      <div class="container">
-        <h2 class="section-title center">Skills</h2>
-        <p class="section-subtitle center">Technologies I work with</p>
-
-        <div class="skills-grid">
-          <div class="skill-category">
-            <h3>Front-End</h3>
-            <ul>
-              <li><span class="skill-tag">HTML5</span></li>
-              <li><span class="skill-tag">CSS3 / Sass</span></li>
-              <li><span class="skill-tag">JavaScript (ES2022+)</span></li>
-              <li><span class="skill-tag">TypeScript</span></li>
-              <li><span class="skill-tag">React</span></li>
-              <li><span class="skill-tag">Next.js</span></li>
-            </ul>
-          </div>
-          <div class="skill-category">
-            <h3>Back-End</h3>
-            <ul>
-              <li><span class="skill-tag">Node.js</span></li>
-              <li><span class="skill-tag">Express</span></li>
-              <li><span class="skill-tag">Python</span></li>
-              <li><span class="skill-tag">Django</span></li>
-              <li><span class="skill-tag">REST APIs</span></li>
-              <li><span class="skill-tag">GraphQL</span></li>
-            </ul>
-          </div>
-          <div class="skill-category">
-            <h3>Tools &amp; Cloud</h3>
-            <ul>
-              <li><span class="skill-tag">Git / GitHub</span></li>
-              <li><span class="skill-tag">Docker</span></li>
-              <li><span class="skill-tag">AWS</span></li>
-              <li><span class="skill-tag">PostgreSQL</span></li>
-              <li><span class="skill-tag">MongoDB</span></li>
-              <li><span class="skill-tag">Figma</span></li>
-            </ul>
-          </div>
         </div>
       </div>
     </section>
@@ -127,130 +90,142 @@
     <section class="section projects" id="projects">
       <div class="container">
         <h2 class="section-title center">Projects</h2>
-        <p class="section-subtitle center">A selection of things I've built</p>
+        <p class="section-subtitle center">One workflow for 3D microscopy, in three open-source repositories</p>
+        <ol class="pipeline-steps" aria-label="Workflow">
+          <li>Segment</li>
+          <li>Track</li>
+          <li>Describe shape</li>
+        </ol>
 
-        <div class="projects-grid">
+        <div class="project-list">
 
-          <article class="project-card">
-            <div class="project-card-header" style="--accent:#6c63ff;">
-              <span class="project-icon">🛒</span>
-            </div>
-            <div class="project-card-body">
-              <h3>ShopSmart</h3>
+          <article class="project">
+            <a class="project-media" href="https://github.com/selenagupta/3d-cell-segmentation" target="_blank" rel="noopener">
+              <img src="assets/projects/segmentation.webp" width="900" height="642" loading="lazy"
+                   alt="Blender render of two segmented cell pairs, in orange, yellow and blue, with small proteins as green dots" />
+            </a>
+            <div class="project-body">
+              <p class="project-kicker">01 · Segment</p>
+              <h3>3D cell segmentation</h3>
               <p>
-                A full-stack e-commerce platform with real-time inventory,
-                Stripe payments, and an admin dashboard.
+                Finds every cell in two-color 3D microscopy stacks, then measures touching cell pairs: surface meshes, Blender
+                renders, contact angles on automatically oriented cross-sections, and the surface tensions those angles imply.
               </p>
+              <ul class="project-points">
+                <li>Seeded 3D watershed for dense tissue and for separate cell groups, with spot detection in a second channel: one pipeline for two kinds of data</li>
+                <li>3D U-Net in PyTorch, trained on simulated tissue (F1 0.92 on held-out synthetic stacks), with a Slurm job that checkpoints and requeues on GPU clusters</li>
+                <li>Junction angles within 1.7° on synthetic pairs, cross-checked by a Fiji macro; Young–Dupré force inference</li>
+                <li>Docker image, Poetry lock file, 33 tests</li>
+              </ul>
               <div class="project-tags">
-                <span>React</span><span>Node.js</span><span>PostgreSQL</span>
+                <span>Python</span><span>scikit-image</span><span>PyTorch</span><span>Blender</span><span>Fiji</span><span>Docker</span><span>Slurm</span>
               </div>
-            </div>
-            <div class="project-card-footer">
-              <a href="#" class="btn-link">Live Demo →</a>
-              <a href="#" class="btn-link">GitHub →</a>
+              <a href="https://github.com/selenagupta/3d-cell-segmentation" class="btn-link" target="_blank" rel="noopener">View on GitHub →</a>
             </div>
           </article>
 
-          <article class="project-card">
-            <div class="project-card-header" style="--accent:#ff6584;">
-              <span class="project-icon">📊</span>
-            </div>
-            <div class="project-card-body">
-              <h3>DataViz Studio</h3>
+          <article class="project">
+            <a class="project-media" href="https://github.com/selenagupta/cell-tracking" target="_blank" rel="noopener">
+              <img src="assets/projects/tracking.webp" width="1100" height="786" loading="lazy"
+                   alt="Blender render of a tissue of tracked cells, each in its own color, with tubes showing each cell's path" />
+            </a>
+            <div class="project-body">
+              <p class="project-kicker">02 · Track</p>
+              <h3>Cell tracking</h3>
               <p>
-                An interactive data-visualization tool that transforms CSV/JSON
-                uploads into beautiful, shareable charts.
+                Follows segmented cells through 3D time-lapses, corrects for the sample's drift and rotation, and scales to
+                movies larger than memory.
               </p>
+              <ul class="project-points">
+                <li>Overlap-based linking with optimal (Hungarian) assignment after drift correction; rigid alignment on reference cells removes a 2.4° turn per time point</li>
+                <li>Photobleaching check with an exponential fit, and per-cell intensity correction</li>
+                <li>Small-spot tracking in the LAP framework with gap closing: 97 % of true links found on simulated spots</li>
+                <li>OME-Zarr and Dask: peak memory stays near 2.4 GB for a 70-time-point series that would need about 41 GB in memory</li>
+              </ul>
               <div class="project-tags">
-                <span>Next.js</span><span>D3.js</span><span>TypeScript</span>
+                <span>Python</span><span>SciPy</span><span>OME-Zarr</span><span>Dask</span><span>Blender</span><span>Docker</span>
               </div>
-            </div>
-            <div class="project-card-footer">
-              <a href="#" class="btn-link">Live Demo →</a>
-              <a href="#" class="btn-link">GitHub →</a>
+              <a href="https://github.com/selenagupta/cell-tracking" class="btn-link" target="_blank" rel="noopener">View on GitHub →</a>
             </div>
           </article>
 
-          <article class="project-card">
-            <div class="project-card-header" style="--accent:#43b89c;">
-              <span class="project-icon">💬</span>
-            </div>
-            <div class="project-card-body">
-              <h3>ChatFlow</h3>
+          <article class="project">
+            <a class="project-media project-media-light" href="https://github.com/selenagupta/shape-descriptor-pipeline" target="_blank" rel="noopener">
+              <img src="assets/projects/shapes.webp" width="1100" height="550" loading="lazy"
+                   alt="A two-cell surface and its spherical-harmonic expansions at degrees 2, 4 and 10, colored by distance to the input surface" />
+            </a>
+            <div class="project-body">
+              <p class="project-kicker">03 · Describe shape</p>
+              <h3>Shape descriptor pipeline</h3>
               <p>
-                A real-time messaging app with rooms, typing indicators,
-                and end-to-end encryption built on WebSockets.
+                Compares and describes 3D cell surfaces quickly: equal-area coarse-graining, k-d tree nearest-neighbor search,
+                and spherical-harmonic shape descriptors.
               </p>
+              <ul class="project-points">
+                <li>A k-d tree takes a mesh-to-mesh comparison from 34 s to 0.18 s at 62k vertices, with an identical result</li>
+                <li>Coarse-graining to 4,000 equal-area points stays within 2 % of the exact distance</li>
+                <li>Rotation-invariant spherical-harmonic spectra, with the expansions rendered in Blender</li>
+                <li>Tested in CI on Python 3.10 and 3.13; exports to MATLAB</li>
+              </ul>
               <div class="project-tags">
-                <span>React</span><span>Socket.io</span><span>MongoDB</span>
+                <span>Python</span><span>NumPy</span><span>SciPy</span><span>trimesh</span><span>Blender</span><span>MATLAB</span>
               </div>
-            </div>
-            <div class="project-card-footer">
-              <a href="#" class="btn-link">Live Demo →</a>
-              <a href="#" class="btn-link">GitHub →</a>
+              <a href="https://github.com/selenagupta/shape-descriptor-pipeline" class="btn-link" target="_blank" rel="noopener">View on GitHub →</a>
             </div>
           </article>
 
-          <article class="project-card">
-            <div class="project-card-header" style="--accent:#f5a623;">
-              <span class="project-icon">🤖</span>
-            </div>
-            <div class="project-card-body">
-              <h3>TaskMind</h3>
-              <p>
-                An AI-powered task manager that auto-prioritizes your to-do
-                list based on deadlines and historical patterns.
-              </p>
-              <div class="project-tags">
-                <span>Python</span><span>Django</span><span>OpenAI API</span>
-              </div>
-            </div>
-            <div class="project-card-footer">
-              <a href="#" class="btn-link">Live Demo →</a>
-              <a href="#" class="btn-link">GitHub →</a>
-            </div>
-          </article>
+        </div>
+      </div>
+    </section>
 
-          <article class="project-card">
-            <div class="project-card-header" style="--accent:#1cb5e0;">
-              <span class="project-icon">🌐</span>
-            </div>
-            <div class="project-card-body">
-              <h3>DevConnect</h3>
-              <p>
-                A social platform for developers to share snippets, ask questions,
-                and find collaboration partners.
-              </p>
-              <div class="project-tags">
-                <span>Next.js</span><span>GraphQL</span><span>AWS</span>
-              </div>
-            </div>
-            <div class="project-card-footer">
-              <a href="#" class="btn-link">Live Demo →</a>
-              <a href="#" class="btn-link">GitHub →</a>
-            </div>
-          </article>
+    <!-- ─── SKILLS ────────────────────────────────────────────── -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section-title center">Skills</h2>
+        <p class="section-subtitle center">What I work with</p>
 
-          <article class="project-card">
-            <div class="project-card-header" style="--accent:#e056fd;">
-              <span class="project-icon">📱</span>
-            </div>
-            <div class="project-card-body">
-              <h3>FitTrack</h3>
-              <p>
-                A progressive web app for logging workouts, tracking PRs,
-                and visualizing fitness progress over time.
-              </p>
-              <div class="project-tags">
-                <span>React</span><span>Chart.js</span><span>Firebase</span>
-              </div>
-            </div>
-            <div class="project-card-footer">
-              <a href="#" class="btn-link">Live Demo →</a>
-              <a href="#" class="btn-link">GitHub →</a>
-            </div>
-          </article>
-
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Computer vision &amp; imaging</h3>
+            <ul>
+              <li><span class="skill-tag">3D segmentation</span></li>
+              <li><span class="skill-tag">Multi-object tracking</span></li>
+              <li><span class="skill-tag">Surface meshes</span></li>
+              <li><span class="skill-tag">Spherical harmonics</span></li>
+              <li><span class="skill-tag">Fiji / ImageJ macros</span></li>
+              <li><span class="skill-tag">Blender</span></li>
+              <li><span class="skill-tag">Deconvolution (Zeiss ZEN)</span></li>
+              <li><span class="skill-tag">Confocal &amp; super-resolution microscopy</span></li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Machine learning &amp; modeling</h3>
+            <ul>
+              <li><span class="skill-tag">Deep learning for 3D segmentation</span></li>
+              <li><span class="skill-tag">XGBoost</span></li>
+              <li><span class="skill-tag">Hierarchical clustering</span></li>
+              <li><span class="skill-tag">Bayesian hierarchical models</span></li>
+              <li><span class="skill-tag">Force-balance models</span></li>
+              <li><span class="skill-tag">Nonlinear systems</span></li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Languages &amp; tools</h3>
+            <ul>
+              <li><span class="skill-tag">Python</span></li>
+              <li><span class="skill-tag">MATLAB</span></li>
+              <li><span class="skill-tag">R</span></li>
+              <li><span class="skill-tag">SQL</span></li>
+              <li><span class="skill-tag">Git / GitHub</span></li>
+              <li><span class="skill-tag">Poetry</span></li>
+              <li><span class="skill-tag">Docker</span></li>
+              <li><span class="skill-tag">pytest</span></li>
+              <li><span class="skill-tag">HPC clusters</span></li>
+              <li><span class="skill-tag">Zarr / Dask</span></li>
+              <li><span class="skill-tag">Databricks</span></li>
+              <li><span class="skill-tag">Streamlit</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -266,13 +241,15 @@
           <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-              <span class="timeline-date">Jan 2024 – Present</span>
-              <h3>Senior Software Engineer</h3>
-              <h4>TechNova Inc. — San Francisco, CA</h4>
+              <span class="timeline-date">May 2026 – Nov 2026</span>
+              <h3>Senior Data Scientist (contract)</h3>
+              <h4>L'Oréal Research &amp; Innovation Center</h4>
               <ul>
-                <li>Led migration of a monolithic Rails app to a React/Node.js micro-service architecture, reducing p95 latency by 40 %.</li>
-                <li>Mentored a team of 4 junior engineers, introducing code-review standards and pair-programming sessions.</li>
-                <li>Shipped a real-time analytics dashboard serving 50 k+ daily active users.</li>
+                <li>Built machine-learning models that relate measured rheology to perceived product texture.</li>
+                <li>Clustered rheological profiles to map open space for new formulations.</li>
+                <li>Linked web-scraped consumer reviews, through sentiment analysis, to sensory-panel and sales data.</li>
+                <li>Standardized multilingual, inconsistently labeled product data, and shipped the models in a Streamlit app on Databricks that chemists run themselves.</li>
+                <li>Python, SQL, XGBoost, Bayesian hierarchical models, Ward's hierarchical clustering, pytest, Databricks.</li>
               </ul>
             </div>
           </div>
@@ -280,13 +257,14 @@
           <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-              <span class="timeline-date">Jun 2022 – Dec 2023</span>
-              <h3>Software Engineer</h3>
-              <h4>Brighthouse Labs — Remote</h4>
+              <span class="timeline-date">Sep 2020 – Jan 2026</span>
+              <h3>PhD Researcher, Mathematical Biology</h3>
+              <h4>Mogilner Lab, NYU Department of Biology &amp; Courant Institute</h4>
               <ul>
-                <li>Built and maintained RESTful APIs consumed by mobile and web clients with 99.9 % uptime.</li>
-                <li>Implemented an OAuth 2.0 / JWT authentication flow, replacing legacy session-based auth.</li>
-                <li>Reduced CI/CD pipeline run-time from 18 min to 6 min through parallelisation and caching.</li>
+                <li>Built a Python pipeline for 3D segmentation, multi-object tracking and feature extraction on hours-long 4D microscopy, used by other lab members.</li>
+                <li>Reconstructed 3D cell surfaces and described their shapes with spherical-harmonic expansions; sped up mesh comparison with coarse-graining and k-d trees.</li>
+                <li>Estimated surface tension and pressure from images with mechanical force-balance models (nonlinear systems in MATLAB), from radii and contact angles measured with Fiji macros.</li>
+                <li>Rendered and aligned time-lapses in Blender, deconvolved super-resolution stacks in Zeiss ZEN, and ran deep-learning segmentation on NYU's HPC cluster.</li>
               </ul>
             </div>
           </div>
@@ -294,16 +272,26 @@
           <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-              <span class="timeline-date">May 2021 – May 2022</span>
-              <h3>Software Engineering Intern</h3>
-              <h4>Axiom Dynamics — New York, NY</h4>
+              <span class="timeline-date">Sep 2014 – Sep 2020</span>
+              <h3>Researcher (student 2014–2018, staff 2018–2020)</h3>
+              <h4>Lehmann Lab, NYU Skirball Institute</h4>
               <ul>
-                <li>Contributed to a customer-facing React dashboard; resolved 30+ accessibility issues to reach WCAG 2.1 AA compliance.</li>
-                <li>Wrote integration tests with Jest &amp; React Testing Library, raising coverage from 52 % to 78 %.</li>
+                <li>Acquired and analyzed fluorescence microscopy images in Zeiss ZEN and Fiji.</li>
+                <li>Analyzed gene-expression data in R (DESeq2).</li>
               </ul>
             </div>
           </div>
 
+        </div>
+
+        <div class="education">
+          <h3 class="education-title">Education &amp; training</h3>
+          <ul class="education-list">
+            <li><strong>PhD, Biology</strong> (focus in mathematical biology) · New York University · 2026</li>
+            <li><strong>BA, Biology</strong> (minor in quantitative biology) · New York University · 2020</li>
+            <li><strong>Analytical and Quantitative Light Microscopy</strong> · Marine Biological Laboratory, Woods Hole · 2023</li>
+            <li><strong>3D Computer Vision</strong> certificate · PixelBank · 2026</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -316,34 +304,13 @@
           Have a project in mind, or just want to say hi? I'd love to hear from you.
         </p>
 
-        <form class="contact-form" id="contact-form" novalidate>
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-          <p class="form-status" id="form-status" aria-live="polite"></p>
-        </form>
-
         <div class="contact-links">
-          <a href="mailto:selena@example.com" class="contact-link" aria-label="Email">
-            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            selena@example.com
-          </a>
-          <a href="https://github.com/selenagupta" class="contact-link" aria-label="GitHub" target="_blank" rel="noopener">
-            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.41 7.86 10.94.57.1.78-.25.78-.55v-1.93c-3.19.69-3.86-1.54-3.86-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.22-1.27-5.22-5.67 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.17a10.96 10.96 0 0 1 2.87-.39c.97.01 1.95.13 2.87.39 2.18-1.48 3.14-1.17 3.14-1.17.62 1.57.23 2.73.11 3.02.74.8 1.18 1.82 1.18 3.07 0 4.41-2.68 5.38-5.23 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.2.66.79.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+          <a href="https://github.com/selenagupta" class="contact-link" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.41 7.86 10.94.57.1.78-.25.78-.55v-1.93c-3.19.69-3.86-1.54-3.86-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.72-1.53-2.55-.29-5.22-1.27-5.22-5.67 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.15 1.17a10.96 10.96 0 0 1 2.87-.39c.97.01 1.95.13 2.87.39 2.18-1.48 3.14-1.17 3.14-1.17.62 1.57.23 2.73.11 3.02.74.8 1.18 1.82 1.18 3.07 0 4.41-2.68 5.38-5.23 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.2.66.79.55A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
             github.com/selenagupta
           </a>
-          <a href="https://linkedin.com/in/selenagupta" class="contact-link" aria-label="LinkedIn" target="_blank" rel="noopener">
-            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM3.56 20.45h3.56V9H3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+          <a href="https://linkedin.com/in/selenagupta" class="contact-link" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM3.56 20.45h3.56V9H3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
             linkedin.com/in/selenagupta
           </a>
         </div>
